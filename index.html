@@ -1,0 +1,212 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Mayank Ningania’s portfolio of red teaming practice, web security labs, projects, and milestones.">
+  <meta name="theme-color" content="#100d0d">
+  <title>Mayank Ningania | Red Teaming Portfolio</title>
+  <link rel="icon" href="assets/favicon.ico?v=side-profile" type="image/x-icon" sizes="16x16 32x32 48x48 64x64">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=IBM+Plex+Mono:wght@400;500;600&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="portfolio.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body id="top">
+  <div class="startup-screen" aria-hidden="true">
+    <div class="startup-lockup">
+      <div class="startup-title">LET’S <span>HACK</span></div>
+      <div class="startup-line"></div>
+    </div>
+  </div>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="shell header-inner">
+      <a class="brand" href="#top"><span class="brand-icon" id="brand-initials" aria-hidden="true">MN</span><span data-name>Mayank Ningania</span></a>
+      <nav aria-label="Main navigation">
+        <a href="#work">Work</a>
+        <a href="#profile">Profile</a>
+        <a href="#journey" id="journey-nav" hidden>Journey</a>
+        <a href="#about">About</a>
+      </nav>
+      <div class="header-actions">
+        <a class="header-resume" data-resume download hidden aria-label="Download résumé">Résumé <span aria-hidden="true">↓</span></a>
+        <a class="header-contact" href="#contact">Get in touch <span aria-hidden="true">↗</span></a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-portrait">
+        <img id="hero-portrait-image" src="assets/mayank-motion-portrait.jpg" width="1536" height="1024" fetchpriority="high" alt="Black-and-white front-facing portrait of Mayank Ningania">
+      </div>
+      <div class="shell hero-inner">
+        <div class="hero-content">
+          <p class="eyebrow hero-kicker"><span class="signal-dot"></span> <span data-role>Red Teaming Portfolio</span></p>
+          <h1 id="hero-title"><span data-headline>Mayank</span><br><em data-headlineAccent>Ningania.</em></h1>
+          <p class="hero-description" data-intro>Hands-on security labs, tools, and field notes on how systems behave and how to defend them.</p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#work">See the work <span aria-hidden="true">↓</span></a>
+            <a class="button button-outline" data-resume download hidden>Download résumé <span aria-hidden="true">↓</span></a>
+          </div>
+        </div>
+        <div class="portrait-controls" role="group" aria-label="Portrait view" hidden>
+          <button type="button" data-portrait="front" aria-pressed="true">Front</button>
+          <button type="button" data-portrait="profile" aria-pressed="false">Profile</button>
+        </div>
+      </div>
+    </section>
+
+    <section id="work" class="work-section" aria-labelledby="work-title">
+      <div class="shell">
+        <div class="work-heading">
+          <h2 id="work-title">Selected work<span>.</span></h2>
+          <div class="work-switch" role="group" aria-label="Select work category">
+            <button type="button" id="work-projects-button" aria-controls="work-projects-panel" aria-pressed="true">Projects</button>
+            <button type="button" id="work-walkthroughs-button" aria-controls="work-walkthroughs-panel" aria-pressed="false">Walkthroughs</button>
+          </div>
+        </div>
+        <section class="work-row" id="work-projects-panel" aria-labelledby="work-projects-button">
+          <div class="scroll-controls">
+            <button type="button" data-scroll="-1" aria-label="Previous project" aria-controls="work-projects" aria-disabled="true">←</button>
+            <button type="button" data-scroll="1" aria-label="Next project" aria-controls="work-projects" aria-disabled="true">→</button>
+          </div>
+          <ul class="work-track scroll-track" id="work-projects" aria-label="Projects"></ul>
+        </section>
+        <section class="work-row" id="work-walkthroughs-panel" aria-labelledby="work-walkthroughs-button" hidden>
+          <div class="scroll-controls" hidden>
+            <button type="button" data-scroll="-1" aria-label="Scroll walkthroughs left" aria-controls="work-walkthroughs">←</button>
+            <button type="button" data-scroll="1" aria-label="Scroll walkthroughs right" aria-controls="work-walkthroughs">→</button>
+          </div>
+          <ul class="work-track scroll-track" id="work-walkthroughs" aria-label="Walkthroughs"></ul>
+        </section>
+      </div>
+    </section>
+
+    <section class="milestone-marquee" aria-label="Career and learning highlights" hidden>
+      <div class="marquee-window">
+        <div class="marquee-track"><ul id="marquee-highlights"></ul></div>
+      </div>
+    </section>
+
+    <section class="profile-section" aria-labelledby="profile-title">
+      <div id="profile" class="shell profile-console">
+        <header class="console-header">
+          <h2 id="profile-title"><span class="console-indicator" aria-hidden="true"></span>Red team console</h2>
+          <nav class="console-shortcuts" aria-label="Profile shortcuts">
+            <a href="#credentials" id="profile-credentials-link" hidden>Credentials <span aria-hidden="true">↗</span></a>
+            <a href="#skillset" id="profile-skills-link" hidden>Skills &amp; tools <span aria-hidden="true">↗</span></a>
+          </nav>
+        </header>
+        <div class="console-grid">
+          <div class="console-identity console-panel">
+            <div class="console-portrait">
+              <img src="assets/console-avatar.jpg" width="768" height="768" loading="lazy" decoding="async" alt="Anonymous hooded figure in charcoal shadow and crimson light">
+            </div>
+            <div class="console-person">
+              <p class="console-prompt" aria-hidden="true"><span>$</span> whoami</p>
+              <h3>Red team learner</h3>
+              <dl class="console-facts">
+                <div><dt>Focus</dt><dd data-role>Red Teaming Portfolio</dd></div>
+                <div><dt>Projects &amp; writeups</dt><dd id="profile-work-count">0</dd></div>
+                <div><dt>Credentials</dt><dd id="profile-credential-count">0</dd></div>
+              </dl>
+            </div>
+            <div class="console-actions">
+              <div class="console-links"></div>
+              <a class="button button-primary" data-resume download hidden>Résumé <span aria-hidden="true">↓</span></a>
+              <a class="console-about" href="#about">About <span aria-hidden="true">↗</span></a>
+            </div>
+          </div>
+          <div class="console-stack">
+            <section class="console-panel console-list-panel" aria-labelledby="profile-training-title" hidden>
+              <h3 id="profile-training-title">Selected credentials</h3>
+              <ul class="console-tags" id="profile-credentials"></ul>
+            </section>
+            <section class="console-panel console-list-panel" aria-labelledby="profile-practice-title" hidden>
+              <h3 id="profile-practice-title">Security practice</h3>
+              <ul class="console-tags" id="profile-practice"></ul>
+            </section>
+            <section class="console-panel console-list-panel" aria-labelledby="profile-tools-title" hidden>
+              <h3 id="profile-tools-title">Tools &amp; platforms</h3>
+              <ul class="console-tags" id="profile-tools"></ul>
+            </section>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="journey" class="content-band" aria-labelledby="journey-title" hidden>
+      <div class="shell content-columns">
+        <h2 id="journey-title">Learning<br>timeline<span>.</span></h2>
+        <ol class="timeline" id="timeline-list"></ol>
+      </div>
+    </section>
+
+    <section id="credentials" class="shell record-section" aria-labelledby="credentials-title" hidden>
+      <h2 id="credentials-title">Certifications<span>.</span></h2>
+      <ul class="record-grid" id="certifications-list"></ul>
+    </section>
+
+    <section id="achievements" class="content-band record-section" aria-labelledby="achievements-title" hidden>
+      <div class="shell">
+        <h2 id="achievements-title">Achievements<span>.</span></h2>
+        <div class="achievement-window">
+          <div class="achievement-track">
+            <ul class="record-grid" id="achievements-list" aria-labelledby="achievements-title"></ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="skillset" class="shell skills-section" aria-labelledby="skills-title" hidden>
+      <h2 id="skills-title">Skills &amp; tools<span>.</span></h2>
+      <div id="skills" class="skill-groups"></div>
+    </section>
+
+    <section id="about" class="about-section">
+      <div class="shell about-inner">
+        <div class="about-text">
+          <h2>About me<span>.</span></h2>
+          <p class="about-copy" data-bio>This portfolio is designed for hands-on security work, from defensive labs and small tools to writeups that explain what happened and what changed.</p>
+        </div>
+        <img class="about-portrait" src="assets/mayank-film-collage.jpg" width="1536" height="1024" loading="lazy" alt="Film collage of Mayank Ningania with a side profile and a smaller front-facing photograph">
+      </div>
+    </section>
+
+    <section id="contact" class="contact-section" aria-labelledby="contact-title">
+      <div class="shell contact-inner">
+        <h2 id="contact-title">Let’s connect<span>.</span></h2>
+        <a class="contact-email" data-contact-email hidden>
+          <img class="contact-icon" src="https://api.iconify.design/lucide/mail.svg?color=%23ed9a90" alt="" width="20" height="20" loading="lazy">
+          <span class="contact-address"></span>
+        </a>
+        <ul class="contact-links" aria-label="Online profiles"></ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="shell footer-inner">
+      <p><span data-name>Mayank Ningania</span> <span class="footer-divider">/</span> <span id="portfolio-status">Portfolio preview</span></p>
+      <a href="#top">Back to top <span aria-hidden="true">↑</span></a>
+    </div>
+  </footer>
+
+  <template id="project-template">
+    <li class="project-card">
+      <a class="project-link">
+        <div class="project-art"></div>
+        <div class="project-body">
+          <h4 class="project-title"></h4>
+          <span class="project-arrow" aria-hidden="true">↗</span>
+          <p class="project-summary"></p>
+        </div>
+      </a>
+    </li>
+  </template>
+</body>
+</html>
